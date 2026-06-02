@@ -1,0 +1,9 @@
+opencv-python
+numpy
+PyQt5
+pygame
+ultralytics
+face_recognition
+dlib
+Pillow
+psutil

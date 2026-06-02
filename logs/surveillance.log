@@ -1,0 +1,855 @@
+2026-06-01 20:50:14,539 [WARNING] pro-surveillance: Google Drive libraries are missing. Drive backup disabled.
+2026-06-01 20:52:56,341 [WARNING] pro-surveillance: Google Drive libraries are missing. Drive backup disabled.
+2026-06-01 20:53:34,864 [ERROR] pro-surveillance: YOLO load error: ultralytics YOLO library is required. Install with: pip install ultralytics
+[2026-06-01 20:53:39] [INFO] Cannot start without YOLO model
+2026-06-01 20:53:39,631 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 20:53:45] [INFO] Cannot start without YOLO model
+2026-06-01 20:53:45,211 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 20:53:50] [INFO] Danger zone cleared
+2026-06-01 20:53:50,447 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-01 20:53:50] [INFO] Danger zone removed
+2026-06-01 20:53:50,449 [INFO] pro-surveillance: INFO: Danger zone removed
+[2026-06-01 20:53:51] [INFO] Danger zone cleared
+2026-06-01 20:53:51,757 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-01 20:53:51] [INFO] Danger zone removed
+2026-06-01 20:53:51,760 [INFO] pro-surveillance: INFO: Danger zone removed
+2026-06-01 20:55:05,297 [WARNING] pro-surveillance: Google Drive libraries are missing. Drive backup disabled.
+2026-06-01 20:55:09,480 [ERROR] pro-surveillance: YOLO load error: ultralytics YOLO library is required. Install with: pip install ultralytics
+2026-06-01 21:00:26,074 [WARNING] pro-surveillance: Google Drive libraries are missing. Drive backup disabled.
+2026-06-01 21:00:32,914 [INFO] pro-surveillance: YOLOv8 person detector loaded
+[2026-06-01 21:00:42] [INFO] Monitoring started
+2026-06-01 21:00:42,907 [INFO] pro-surveillance: INFO: Monitoring started
+[2026-06-01 21:00:48] [INFO] Monitoring stopped
+2026-06-01 21:00:48,546 [INFO] pro-surveillance: INFO: Monitoring stopped
+[2026-06-01 21:00:48] [INFO] Danger zone cleared
+2026-06-01 21:00:48,797 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-01 21:00:48] [INFO] Danger zone removed
+2026-06-01 21:00:48,798 [INFO] pro-surveillance: INFO: Danger zone removed
+[2026-06-01 21:00:58] [INFO] Camera URL updated to: http://192.168.1.5:8080/video
+2026-06-01 21:00:58,071 [INFO] pro-surveillance: INFO: Camera URL updated to: http://192.168.1.5:8080/video
+[2026-06-01 21:02:14] [INFO] Camera error: Unable to open camera stream: http://192.168.1.5:8080/video
+2026-06-01 21:02:14,329 [INFO] pro-surveillance: INFO: Camera error: Unable to open camera stream: http://192.168.1.5:8080/video
+2026-06-01 21:48:54,946 [WARNING] pro-surveillance: Google Drive libraries are missing. Drive backup disabled.
+2026-06-01 21:48:59,736 [ERROR] pro-surveillance: YOLO load error: YOLO.__init__() got an unexpected keyword argument 'device'
+[2026-06-01 21:49:07] [INFO] Cannot start without YOLO model
+2026-06-01 21:49:07,786 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 21:49:10] [INFO] Cannot start without YOLO model
+2026-06-01 21:49:10,879 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 21:49:51] [INFO] Entered fullscreen mode
+2026-06-01 21:49:51,793 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-01 21:50:00] [INFO] Cannot start without YOLO model
+2026-06-01 21:50:00,849 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 21:51:28] [INFO] Danger zone cleared
+2026-06-01 21:51:28,663 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-01 22:06:48] [INFO] Exited fullscreen mode
+2026-06-01 22:06:48,169 [INFO] pro-surveillance: INFO: Exited fullscreen mode
+[2026-06-01 22:06:50] [INFO] Cannot start without YOLO model
+2026-06-01 22:06:50,901 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 22:06:59] [INFO] Entered fullscreen mode
+2026-06-01 22:06:59,653 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-01 22:07:11] [INFO] Cannot start without YOLO model
+2026-06-01 22:07:11,130 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 22:07:13] [INFO] Cannot start without YOLO model
+2026-06-01 22:07:13,805 [INFO] pro-surveillance: INFO: Cannot start without YOLO model
+[2026-06-01 22:07:23] [INFO] Exited fullscreen mode
+2026-06-01 22:07:23,004 [INFO] pro-surveillance: INFO: Exited fullscreen mode
+2026-06-02 08:09:41,307 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 08:09:41,308 [INFO] pro-surveillance: Face recognition enabled, but no known faces were found.
+[2026-06-02 08:09:46] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 08:09:46,525 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 08:09:46] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 08:09:46,528 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 08:09:48] [INFO] Connected to 0
+2026-06-02 08:09:48,744 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 08:09:51,426 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080951.jpg
+[2026-06-02 08:09:51] [INFO] Person entered view and image saved.
+2026-06-02 08:09:51,427 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:09:51,430 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_080951.jpg
+[2026-06-02 08:09:51] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:09:51,431 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:09:51,986 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080951.jpg
+[2026-06-02 08:09:51] [INFO] Person entered view and image saved.
+2026-06-02 08:09:51,988 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:09:52,676 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080952.jpg
+[2026-06-02 08:09:52] [INFO] Person entered view and image saved.
+2026-06-02 08:09:52,678 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:09:52,925 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080952.jpg
+[2026-06-02 08:09:52] [INFO] Person entered view and image saved.
+2026-06-02 08:09:52,926 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:09:53,135 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080953.jpg
+[2026-06-02 08:09:53] [INFO] Person entered view and image saved.
+2026-06-02 08:09:53,136 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:09:54,683 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080954.jpg
+[2026-06-02 08:09:54] [INFO] Person entered view and image saved.
+2026-06-02 08:09:54,685 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:09:54,942 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_080954.jpg
+[2026-06-02 08:09:54] [INFO] Person entered view and image saved.
+2026-06-02 08:09:54,944 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:03,513 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081003.jpg
+[2026-06-02 08:10:03] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:10:03,517 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:10:15,529 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081015.jpg
+[2026-06-02 08:10:15] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:10:15,531 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:10:27,655 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081027.jpg
+[2026-06-02 08:10:27] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:10:27,657 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:10:39,776 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081039.jpg
+[2026-06-02 08:10:39] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:10:39,778 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:10:49,610 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081049.jpg
+[2026-06-02 08:10:49] [INFO] Person entered view and image saved.
+2026-06-02 08:10:49,611 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+[2026-06-02 08:10:49] [INFO] Entered fullscreen mode
+2026-06-02 08:10:49,637 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+2026-06-02 08:10:49,897 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081049.jpg
+[2026-06-02 08:10:49] [INFO] Person entered view and image saved.
+2026-06-02 08:10:49,899 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:50,081 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081050.jpg
+[2026-06-02 08:10:50] [INFO] Person entered view and image saved.
+2026-06-02 08:10:50,083 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:51,925 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081051.jpg
+[2026-06-02 08:10:51] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:10:51,927 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:10:52,971 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081052.jpg
+[2026-06-02 08:10:52] [INFO] Person entered view and image saved.
+2026-06-02 08:10:52,972 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:53,735 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081053.jpg
+[2026-06-02 08:10:53] [INFO] Person entered view and image saved.
+2026-06-02 08:10:53,736 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:56,581 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081056.jpg
+[2026-06-02 08:10:56] [INFO] Person entered view and image saved.
+2026-06-02 08:10:56,582 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:56,771 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081056.jpg
+[2026-06-02 08:10:56] [INFO] Person entered view and image saved.
+2026-06-02 08:10:56,773 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:59,284 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081059.jpg
+[2026-06-02 08:10:59] [INFO] Person entered view and image saved.
+2026-06-02 08:10:59,287 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:10:59,882 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081059.jpg
+[2026-06-02 08:10:59] [INFO] Person entered view and image saved.
+2026-06-02 08:10:59,883 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:00,976 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081100.jpg
+[2026-06-02 08:11:00] [INFO] Person entered view and image saved.
+2026-06-02 08:11:00,978 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:01,509 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081101.jpg
+[2026-06-02 08:11:01] [INFO] Person entered view and image saved.
+2026-06-02 08:11:01,511 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:03,625 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081103.jpg
+[2026-06-02 08:11:03] [INFO] Person entered view and image saved.
+2026-06-02 08:11:03,627 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:03,901 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081103.jpg
+[2026-06-02 08:11:03] [INFO] Person entered view and image saved.
+2026-06-02 08:11:03,902 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:04,922 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081104.jpg
+[2026-06-02 08:11:04] [INFO] Person entered view and image saved.
+2026-06-02 08:11:04,924 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:06,829 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081106.jpg
+[2026-06-02 08:11:06] [INFO] Person entered view and image saved.
+2026-06-02 08:11:06,831 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:07,111 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081107.jpg
+[2026-06-02 08:11:07] [INFO] Person entered view and image saved.
+2026-06-02 08:11:07,113 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:08,941 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081108.jpg
+[2026-06-02 08:11:08] [INFO] Person entered view and image saved.
+2026-06-02 08:11:08,943 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:09,217 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081109.jpg
+[2026-06-02 08:11:09] [INFO] Person entered view and image saved.
+2026-06-02 08:11:09,219 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:11:19,930 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081119.jpg
+[2026-06-02 08:11:19] [INFO] Person entered view and image saved.
+2026-06-02 08:11:19,933 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:15:33,802 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 08:15:33,802 [INFO] pro-surveillance: Face recognition enabled, but no known faces were found.
+[2026-06-02 08:15:40] [INFO] Entered fullscreen mode
+2026-06-02 08:15:40,583 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 08:16:50] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 08:16:50,884 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 08:16:50] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 08:16:50,889 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 08:16:52] [INFO] Connected to 0
+2026-06-02 08:16:52,743 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 08:16:54,888 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081654.jpg
+[2026-06-02 08:16:54] [INFO] Person entered view and image saved.
+2026-06-02 08:16:54,889 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:54,892 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081654.jpg
+[2026-06-02 08:16:54] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:16:54,893 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:16:55,069 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081655.jpg
+[2026-06-02 08:16:55] [INFO] Person entered view and image saved.
+2026-06-02 08:16:55,071 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:55,613 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081655.jpg
+[2026-06-02 08:16:55] [INFO] Person entered view and image saved.
+2026-06-02 08:16:55,615 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:56,559 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081656.jpg
+[2026-06-02 08:16:56] [INFO] Person entered view and image saved.
+2026-06-02 08:16:56,561 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:56,817 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081656.jpg
+[2026-06-02 08:16:56] [INFO] Person entered view and image saved.
+2026-06-02 08:16:56,818 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:57,094 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081657.jpg
+[2026-06-02 08:16:57] [INFO] Person entered view and image saved.
+2026-06-02 08:16:57,097 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:57,327 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081657.jpg
+[2026-06-02 08:16:57] [INFO] Person entered view and image saved.
+2026-06-02 08:16:57,329 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:57,598 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081657.jpg
+[2026-06-02 08:16:57] [INFO] Person entered view and image saved.
+2026-06-02 08:16:57,601 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:57,860 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081657.jpg
+[2026-06-02 08:16:57] [INFO] Person entered view and image saved.
+2026-06-02 08:16:57,861 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:58,100 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081658.jpg
+[2026-06-02 08:16:58] [INFO] Person entered view and image saved.
+2026-06-02 08:16:58,102 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:16:58,316 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081658.jpg
+[2026-06-02 08:16:58] [INFO] Person entered view and image saved.
+2026-06-02 08:16:58,318 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:01,290 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081701.jpg
+[2026-06-02 08:17:01] [INFO] Person entered view and image saved.
+2026-06-02 08:17:01,292 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:01,530 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081701.jpg
+[2026-06-02 08:17:01] [INFO] Person entered view and image saved.
+2026-06-02 08:17:01,533 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:01,763 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081701.jpg
+[2026-06-02 08:17:01] [INFO] Person entered view and image saved.
+2026-06-02 08:17:01,764 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:02,015 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081702.jpg
+[2026-06-02 08:17:02] [INFO] Person entered view and image saved.
+2026-06-02 08:17:02,016 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:02,237 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081702.jpg
+[2026-06-02 08:17:02] [INFO] Person entered view and image saved.
+2026-06-02 08:17:02,238 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:02,487 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081702.jpg
+[2026-06-02 08:17:02] [INFO] Person entered view and image saved.
+2026-06-02 08:17:02,489 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:02,712 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081702.jpg
+[2026-06-02 08:17:02] [INFO] Person entered view and image saved.
+2026-06-02 08:17:02,714 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:02,946 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081702.jpg
+[2026-06-02 08:17:02] [INFO] Person entered view and image saved.
+2026-06-02 08:17:02,948 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:03,183 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081703.jpg
+[2026-06-02 08:17:03] [INFO] Person entered view and image saved.
+2026-06-02 08:17:03,185 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+[2026-06-02 08:17:03] [INFO] Monitoring stopped
+2026-06-02 08:17:03,644 [INFO] pro-surveillance: INFO: Monitoring stopped
+2026-06-02 08:17:03,796 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081703.jpg
+[2026-06-02 08:17:03] [INFO] Person entered view and image saved.
+2026-06-02 08:17:03,798 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:04,040 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081704.jpg
+[2026-06-02 08:17:04] [INFO] Person entered view and image saved.
+2026-06-02 08:17:04,043 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:04,225 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081704.jpg
+[2026-06-02 08:17:04] [INFO] Person entered view and image saved.
+2026-06-02 08:17:04,227 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+[2026-06-02 08:17:07] [INFO] Danger zone cleared
+2026-06-02 08:17:07,479 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-02 08:17:07] [INFO] Danger zone removed
+2026-06-02 08:17:07,481 [INFO] pro-surveillance: INFO: Danger zone removed
+[2026-06-02 08:17:14] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 08:17:14,320 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 08:17:14] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 08:17:14,322 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 08:17:15] [INFO] Connected to 0
+2026-06-02 08:17:15,636 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 08:17:16,069 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081716.jpg
+[2026-06-02 08:17:16] [INFO] Person entered view and image saved.
+2026-06-02 08:17:16,071 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:16,074 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081716.jpg
+[2026-06-02 08:17:16] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:17:16,075 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:17:25,749 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081725.jpg
+[2026-06-02 08:17:25] [INFO] Person entered view and image saved.
+2026-06-02 08:17:25,751 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:25,927 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081725.jpg
+[2026-06-02 08:17:25] [INFO] Person entered view and image saved.
+2026-06-02 08:17:25,929 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:28,086 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081728.jpg
+[2026-06-02 08:17:28] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:17:28,088 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:17:30,834 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081730.jpg
+[2026-06-02 08:17:30] [INFO] Person entered view and image saved.
+2026-06-02 08:17:30,836 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:31,055 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_081731.jpg
+[2026-06-02 08:17:31] [INFO] Person entered view and image saved.
+2026-06-02 08:17:31,057 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:17:40,119 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_081740.jpg
+[2026-06-02 08:17:40] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:17:40,121 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:20:20,573 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 08:20:20,573 [INFO] pro-surveillance: Face recognition enabled, but no known faces were found.
+[2026-06-02 08:20:25] [INFO] Entered fullscreen mode
+2026-06-02 08:20:25,158 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 08:20:59] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 08:20:59,897 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 08:20:59] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 08:20:59,900 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 08:21:01] [INFO] Connected to 0
+2026-06-02 08:21:01,555 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 08:21:03,113 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_082103.jpg
+[2026-06-02 08:21:03] [INFO] Person entered view and image saved.
+2026-06-02 08:21:03,114 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 08:21:22,130 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_082122.jpg
+[2026-06-02 08:21:22] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:21:22,132 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:21:34,232 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_082134.jpg
+[2026-06-02 08:21:34] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:21:34,233 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:21:46,298 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_082146.jpg
+[2026-06-02 08:21:46] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:21:46,300 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 08:21:58,362 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_082158.jpg
+[2026-06-02 08:21:58] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 08:21:58,364 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:05:03,882 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 10:05:03,883 [INFO] pro-surveillance: Face recognition enabled, but no known faces were found.
+[2026-06-02 10:05:10] [INFO] Entered fullscreen mode
+2026-06-02 10:05:10,572 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 10:05:14] [INFO] Danger zone cleared
+2026-06-02 10:05:14,666 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-02 10:05:16] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 10:05:16,129 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 10:05:16] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 10:05:16,147 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 10:05:19] [INFO] Connected to 0
+2026-06-02 10:05:19,145 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 10:05:22,836 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100522.jpg
+[2026-06-02 10:05:22] [INFO] Person entered view and image saved.
+2026-06-02 10:05:22,837 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:22,840 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100522.jpg
+[2026-06-02 10:05:22] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:05:22,841 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:05:23,059 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100523.jpg
+[2026-06-02 10:05:23] [INFO] Person entered view and image saved.
+2026-06-02 10:05:23,060 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:23,272 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100523.jpg
+[2026-06-02 10:05:23] [INFO] Person entered view and image saved.
+2026-06-02 10:05:23,273 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:23,475 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100523.jpg
+[2026-06-02 10:05:23] [INFO] Person entered view and image saved.
+2026-06-02 10:05:23,477 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:23,679 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100523.jpg
+[2026-06-02 10:05:23] [INFO] Person entered view and image saved.
+2026-06-02 10:05:23,680 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:24,146 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100524.jpg
+[2026-06-02 10:05:24] [INFO] Person entered view and image saved.
+2026-06-02 10:05:24,147 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:24,371 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100524.jpg
+[2026-06-02 10:05:24] [INFO] Person entered view and image saved.
+2026-06-02 10:05:24,373 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:24,620 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100524.jpg
+[2026-06-02 10:05:24] [INFO] Person entered view and image saved.
+2026-06-02 10:05:24,621 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:29,876 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100529.jpg
+[2026-06-02 10:05:29] [INFO] Person entered view and image saved.
+2026-06-02 10:05:29,878 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:30,115 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100530.jpg
+[2026-06-02 10:05:30] [INFO] Person entered view and image saved.
+2026-06-02 10:05:30,117 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:30,342 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100530.jpg
+[2026-06-02 10:05:30] [INFO] Person entered view and image saved.
+2026-06-02 10:05:30,343 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:30,565 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100530.jpg
+[2026-06-02 10:05:30] [INFO] Person entered view and image saved.
+2026-06-02 10:05:30,567 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:31,487 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100531.jpg
+[2026-06-02 10:05:31] [INFO] Person entered view and image saved.
+2026-06-02 10:05:31,489 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:31,746 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100531.jpg
+[2026-06-02 10:05:31] [INFO] Person entered view and image saved.
+2026-06-02 10:05:31,747 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:31,977 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100531.jpg
+[2026-06-02 10:05:31] [INFO] Person entered view and image saved.
+2026-06-02 10:05:31,979 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:32,221 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100532.jpg
+[2026-06-02 10:05:32] [INFO] Person entered view and image saved.
+2026-06-02 10:05:32,222 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:32,448 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100532.jpg
+[2026-06-02 10:05:32] [INFO] Person entered view and image saved.
+2026-06-02 10:05:32,449 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:32,677 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100532.jpg
+[2026-06-02 10:05:32] [INFO] Person entered view and image saved.
+2026-06-02 10:05:32,678 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:32,923 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100532.jpg
+[2026-06-02 10:05:32] [INFO] Person entered view and image saved.
+2026-06-02 10:05:32,924 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:05:34,861 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100534.jpg
+[2026-06-02 10:05:34] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:05:34,862 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:05:46,953 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100546.jpg
+[2026-06-02 10:05:46] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:05:46,954 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:05:58,938 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100558.jpg
+[2026-06-02 10:05:58] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:05:58,940 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:06:11,003 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100611.jpg
+[2026-06-02 10:06:11] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:06:11,005 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:06:23,088 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100623.jpg
+[2026-06-02 10:06:23] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:06:23,090 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:09:22,977 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 10:09:22,978 [INFO] pro-surveillance: Face recognition enabled, but no known faces were found.
+[2026-06-02 10:09:26] [INFO] Entered fullscreen mode
+2026-06-02 10:09:26,975 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 10:09:39] [INFO] Danger zone cleared
+2026-06-02 10:09:39,878 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-02 10:09:39] [INFO] Danger zone removed
+2026-06-02 10:09:39,879 [INFO] pro-surveillance: INFO: Danger zone removed
+[2026-06-02 10:09:41] [INFO] Danger zone cleared
+2026-06-02 10:09:41,013 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-02 10:09:41] [INFO] Danger zone removed
+2026-06-02 10:09:41,015 [INFO] pro-surveillance: INFO: Danger zone removed
+[2026-06-02 10:09:46] [INFO] Danger zone cleared
+2026-06-02 10:09:46,604 [INFO] pro-surveillance: INFO: Danger zone cleared
+[2026-06-02 10:09:46] [INFO] Danger zone removed
+2026-06-02 10:09:46,605 [INFO] pro-surveillance: INFO: Danger zone removed
+[2026-06-02 10:09:53] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 10:09:53,339 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 10:09:53] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 10:09:53,342 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 10:09:55] [INFO] Connected to 0
+2026-06-02 10:09:55,676 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 10:09:57,438 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100957.jpg
+[2026-06-02 10:09:57] [INFO] Person entered view and image saved.
+2026-06-02 10:09:57,439 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:57,442 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_100957.jpg
+[2026-06-02 10:09:57] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:09:57,443 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:09:57,643 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100957.jpg
+[2026-06-02 10:09:57] [INFO] Person entered view and image saved.
+2026-06-02 10:09:57,646 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:57,853 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100957.jpg
+[2026-06-02 10:09:57] [INFO] Person entered view and image saved.
+2026-06-02 10:09:57,854 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:58,046 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100958.jpg
+[2026-06-02 10:09:58] [INFO] Person entered view and image saved.
+2026-06-02 10:09:58,048 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:58,283 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100958.jpg
+[2026-06-02 10:09:58] [INFO] Person entered view and image saved.
+2026-06-02 10:09:58,287 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:58,485 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100958.jpg
+[2026-06-02 10:09:58] [INFO] Person entered view and image saved.
+2026-06-02 10:09:58,487 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:58,729 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100958.jpg
+[2026-06-02 10:09:58] [INFO] Person entered view and image saved.
+2026-06-02 10:09:58,731 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:58,971 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100958.jpg
+[2026-06-02 10:09:58] [INFO] Person entered view and image saved.
+2026-06-02 10:09:58,972 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:59,196 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100959.jpg
+[2026-06-02 10:09:59] [INFO] Person entered view and image saved.
+2026-06-02 10:09:59,198 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:09:59,419 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_100959.jpg
+[2026-06-02 10:09:59] [INFO] Person entered view and image saved.
+2026-06-02 10:09:59,428 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:07,914 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101007.jpg
+[2026-06-02 10:10:07] [INFO] Person entered view and image saved.
+2026-06-02 10:10:07,916 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:08,143 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101008.jpg
+[2026-06-02 10:10:08] [INFO] Person entered view and image saved.
+2026-06-02 10:10:08,144 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:08,363 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101008.jpg
+[2026-06-02 10:10:08] [INFO] Person entered view and image saved.
+2026-06-02 10:10:08,365 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:08,519 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101008.jpg
+[2026-06-02 10:10:08] [INFO] Person entered view and image saved.
+2026-06-02 10:10:08,521 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:09,529 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101009.jpg
+[2026-06-02 10:10:09] [INFO] Person entered view and image saved.
+2026-06-02 10:10:09,531 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:09,534 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_101009.jpg
+[2026-06-02 10:10:09] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:10:09,536 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:10:09,757 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101009.jpg
+[2026-06-02 10:10:09] [INFO] Person entered view and image saved.
+2026-06-02 10:10:09,758 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:09,975 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101009.jpg
+[2026-06-02 10:10:09] [INFO] Person entered view and image saved.
+2026-06-02 10:10:09,976 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:11,368 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101011.jpg
+[2026-06-02 10:10:11] [INFO] Person entered view and image saved.
+2026-06-02 10:10:11,370 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:11,619 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101011.jpg
+[2026-06-02 10:10:11] [INFO] Person entered view and image saved.
+2026-06-02 10:10:11,620 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:11,845 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101011.jpg
+[2026-06-02 10:10:11] [INFO] Person entered view and image saved.
+2026-06-02 10:10:11,846 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:12,099 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101012.jpg
+[2026-06-02 10:10:12] [INFO] Person entered view and image saved.
+2026-06-02 10:10:12,101 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:12,341 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101012.jpg
+[2026-06-02 10:10:12] [INFO] Person entered view and image saved.
+2026-06-02 10:10:12,343 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:12,604 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101012.jpg
+[2026-06-02 10:10:12] [INFO] Person entered view and image saved.
+2026-06-02 10:10:12,615 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:12,866 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101012.jpg
+[2026-06-02 10:10:12] [INFO] Person entered view and image saved.
+2026-06-02 10:10:12,868 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:13,108 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101013.jpg
+[2026-06-02 10:10:13] [INFO] Person entered view and image saved.
+2026-06-02 10:10:13,110 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:13,347 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101013.jpg
+[2026-06-02 10:10:13] [INFO] Person entered view and image saved.
+2026-06-02 10:10:13,350 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:13,629 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101013.jpg
+[2026-06-02 10:10:13] [INFO] Person entered view and image saved.
+2026-06-02 10:10:13,631 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:13,871 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101013.jpg
+[2026-06-02 10:10:13] [INFO] Person entered view and image saved.
+2026-06-02 10:10:13,873 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:14,132 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101014.jpg
+[2026-06-02 10:10:14] [INFO] Person entered view and image saved.
+2026-06-02 10:10:14,134 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:14,374 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101014.jpg
+[2026-06-02 10:10:14] [INFO] Person entered view and image saved.
+2026-06-02 10:10:14,376 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:14,619 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101014.jpg
+[2026-06-02 10:10:14] [INFO] Person entered view and image saved.
+2026-06-02 10:10:14,624 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:14,877 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101014.jpg
+[2026-06-02 10:10:14] [INFO] Person entered view and image saved.
+2026-06-02 10:10:14,879 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:15,132 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101015.jpg
+[2026-06-02 10:10:15] [INFO] Person entered view and image saved.
+2026-06-02 10:10:15,136 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:15,382 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101015.jpg
+[2026-06-02 10:10:15] [INFO] Person entered view and image saved.
+2026-06-02 10:10:15,386 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:15,681 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101015.jpg
+[2026-06-02 10:10:15] [INFO] Person entered view and image saved.
+2026-06-02 10:10:15,683 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:15,957 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101015.jpg
+[2026-06-02 10:10:15] [INFO] Person entered view and image saved.
+2026-06-02 10:10:15,958 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:16,185 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101016.jpg
+[2026-06-02 10:10:16] [INFO] Person entered view and image saved.
+2026-06-02 10:10:16,187 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:16,407 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101016.jpg
+[2026-06-02 10:10:16] [INFO] Person entered view and image saved.
+2026-06-02 10:10:16,416 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:21,566 [INFO] pro-surveillance: Saved capture: captures\unknown_alert_20260602_101021.jpg
+[2026-06-02 10:10:21] [INFO] Unknown person detected and alarm triggered.
+2026-06-02 10:10:21,567 [INFO] pro-surveillance: INFO: Unknown person detected and alarm triggered.
+2026-06-02 10:10:22,045 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101022.jpg
+[2026-06-02 10:10:22] [INFO] Person entered view and image saved.
+2026-06-02 10:10:22,047 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:22,087 [INFO] pro-surveillance: Saved capture: captures\manual_20260602_101022.jpg
+[2026-06-02 10:10:22] [INFO] Manual screenshot saved: manual_20260602_101022.jpg
+2026-06-02 10:10:22,089 [INFO] pro-surveillance: INFO: Manual screenshot saved: manual_20260602_101022.jpg
+[2026-06-02 10:10:22] [INFO] Registered known person: kiruthika
+2026-06-02 10:10:22,273 [INFO] pro-surveillance: INFO: Registered known person: kiruthika
+2026-06-02 10:10:22,506 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101022.jpg
+[2026-06-02 10:10:22] [INFO] Person entered view and image saved.
+2026-06-02 10:10:22,508 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:22,711 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101022.jpg
+[2026-06-02 10:10:22] [INFO] Person entered view and image saved.
+2026-06-02 10:10:22,715 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:22,947 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101022.jpg
+[2026-06-02 10:10:22] [INFO] Person entered view and image saved.
+2026-06-02 10:10:22,950 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:23,152 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101023.jpg
+[2026-06-02 10:10:23] [INFO] Person entered view and image saved.
+2026-06-02 10:10:23,154 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:23,386 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101023.jpg
+[2026-06-02 10:10:23] [INFO] Person entered view and image saved.
+2026-06-02 10:10:23,387 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:23,633 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101023.jpg
+[2026-06-02 10:10:23] [INFO] Person entered view and image saved.
+2026-06-02 10:10:23,635 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:23,824 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101023.jpg
+[2026-06-02 10:10:23] [INFO] Person entered view and image saved.
+2026-06-02 10:10:23,826 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:36,573 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101036.jpg
+[2026-06-02 10:10:36] [INFO] Person entered view and image saved.
+2026-06-02 10:10:36,575 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:36,735 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101036.jpg
+[2026-06-02 10:10:36] [INFO] Person entered view and image saved.
+2026-06-02 10:10:36,737 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:37,533 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101037.jpg
+[2026-06-02 10:10:37] [INFO] Person entered view and image saved.
+2026-06-02 10:10:37,534 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:37,788 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101037.jpg
+[2026-06-02 10:10:37] [INFO] Person entered view and image saved.
+2026-06-02 10:10:37,790 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:38,016 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101038.jpg
+[2026-06-02 10:10:38] [INFO] Person entered view and image saved.
+2026-06-02 10:10:38,018 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:38,228 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101038.jpg
+[2026-06-02 10:10:38] [INFO] Person entered view and image saved.
+2026-06-02 10:10:38,230 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:38,451 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101038.jpg
+[2026-06-02 10:10:38] [INFO] Person entered view and image saved.
+2026-06-02 10:10:38,452 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:38,676 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101038.jpg
+[2026-06-02 10:10:38] [INFO] Person entered view and image saved.
+2026-06-02 10:10:38,678 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:38,905 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101038.jpg
+[2026-06-02 10:10:38] [INFO] Person entered view and image saved.
+2026-06-02 10:10:38,906 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:39,123 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101039.jpg
+[2026-06-02 10:10:39] [INFO] Person entered view and image saved.
+2026-06-02 10:10:39,124 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:39,342 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101039.jpg
+[2026-06-02 10:10:39] [INFO] Person entered view and image saved.
+2026-06-02 10:10:39,343 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:10:50,045 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101050.jpg
+[2026-06-02 10:10:50] [INFO] Person entered view and image saved.
+2026-06-02 10:10:50,049 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+[2026-06-02 10:11:19] [INFO] Registered known person: kiruthika
+2026-06-02 10:11:19,534 [INFO] pro-surveillance: INFO: Registered known person: kiruthika
+[2026-06-02 10:11:19] [INFO] Monitoring stopped
+2026-06-02 10:11:19,877 [INFO] pro-surveillance: INFO: Monitoring stopped
+2026-06-02 10:12:26,650 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101226.jpg
+[2026-06-02 10:12:26] [INFO] Person entered view and image saved.
+2026-06-02 10:12:26,651 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:26,848 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101226.jpg
+[2026-06-02 10:12:26] [INFO] Person entered view and image saved.
+2026-06-02 10:12:26,850 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:27,035 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101227.jpg
+[2026-06-02 10:12:27] [INFO] Person entered view and image saved.
+2026-06-02 10:12:27,037 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:27,230 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101227.jpg
+[2026-06-02 10:12:27] [INFO] Person entered view and image saved.
+2026-06-02 10:12:27,232 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:27,444 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101227.jpg
+[2026-06-02 10:12:27] [INFO] Person entered view and image saved.
+2026-06-02 10:12:27,446 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:27,636 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101227.jpg
+[2026-06-02 10:12:27] [INFO] Person entered view and image saved.
+2026-06-02 10:12:27,638 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:27,861 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101227.jpg
+[2026-06-02 10:12:27] [INFO] Person entered view and image saved.
+2026-06-02 10:12:27,862 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:28,073 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101228.jpg
+[2026-06-02 10:12:28] [INFO] Person entered view and image saved.
+2026-06-02 10:12:28,075 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:28,289 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101228.jpg
+[2026-06-02 10:12:28] [INFO] Person entered view and image saved.
+2026-06-02 10:12:28,292 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:28,488 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101228.jpg
+[2026-06-02 10:12:28] [INFO] Person entered view and image saved.
+2026-06-02 10:12:28,490 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:28,696 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101228.jpg
+[2026-06-02 10:12:28] [INFO] Person entered view and image saved.
+2026-06-02 10:12:28,697 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:29,007 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101229.jpg
+[2026-06-02 10:12:29] [INFO] Person entered view and image saved.
+2026-06-02 10:12:29,009 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:29,211 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101229.jpg
+[2026-06-02 10:12:29] [INFO] Person entered view and image saved.
+2026-06-02 10:12:29,213 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:29,384 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101229.jpg
+[2026-06-02 10:12:29] [INFO] Person entered view and image saved.
+2026-06-02 10:12:29,386 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:29,546 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101229.jpg
+[2026-06-02 10:12:29] [INFO] Person entered view and image saved.
+2026-06-02 10:12:29,547 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:34,726 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101234.jpg
+[2026-06-02 10:12:34] [INFO] Person entered view and image saved.
+2026-06-02 10:12:34,727 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:34,919 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101234.jpg
+[2026-06-02 10:12:34] [INFO] Person entered view and image saved.
+2026-06-02 10:12:34,920 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:35,109 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101235.jpg
+[2026-06-02 10:12:35] [INFO] Person entered view and image saved.
+2026-06-02 10:12:35,111 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:35,300 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101235.jpg
+[2026-06-02 10:12:35] [INFO] Person entered view and image saved.
+2026-06-02 10:12:35,302 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:35,510 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101235.jpg
+[2026-06-02 10:12:35] [INFO] Person entered view and image saved.
+2026-06-02 10:12:35,512 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:35,699 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101235.jpg
+[2026-06-02 10:12:35] [INFO] Person entered view and image saved.
+2026-06-02 10:12:35,701 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:35,933 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101235.jpg
+[2026-06-02 10:12:35] [INFO] Person entered view and image saved.
+2026-06-02 10:12:35,934 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:12:36,121 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101236.jpg
+[2026-06-02 10:12:36] [INFO] Person entered view and image saved.
+2026-06-02 10:12:36,123 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:15:11,411 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 10:15:11,411 [INFO] pro-surveillance: Loaded 2 known face templates
+[2026-06-02 10:15:18] [INFO] Entered fullscreen mode
+2026-06-02 10:15:18,658 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 10:16:27] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 10:16:27,032 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 10:16:27] [INFO] Monitoring started with Laptop Webcam
+2026-06-02 10:16:27,035 [INFO] pro-surveillance: INFO: Monitoring started with Laptop Webcam
+[2026-06-02 10:16:29] [INFO] Connected to 0
+2026-06-02 10:16:29,336 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 10:16:29,886 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101629.jpg
+[2026-06-02 10:16:29] [INFO] Person entered view and image saved.
+2026-06-02 10:16:29,889 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:30,171 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101630.jpg
+[2026-06-02 10:16:30] [INFO] Person entered view and image saved.
+2026-06-02 10:16:30,174 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:30,437 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101630.jpg
+[2026-06-02 10:16:30] [INFO] Person entered view and image saved.
+2026-06-02 10:16:30,439 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:30,678 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101630.jpg
+[2026-06-02 10:16:30] [INFO] Person entered view and image saved.
+2026-06-02 10:16:30,680 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:30,877 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101630.jpg
+[2026-06-02 10:16:30] [INFO] Person entered view and image saved.
+2026-06-02 10:16:30,878 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:31,108 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101631.jpg
+[2026-06-02 10:16:31] [INFO] Person entered view and image saved.
+2026-06-02 10:16:31,110 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:31,309 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101631.jpg
+[2026-06-02 10:16:31] [INFO] Person entered view and image saved.
+2026-06-02 10:16:31,311 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:31,493 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101631.jpg
+[2026-06-02 10:16:31] [INFO] Person entered view and image saved.
+2026-06-02 10:16:31,495 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:31,717 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101631.jpg
+[2026-06-02 10:16:31] [INFO] Person entered view and image saved.
+2026-06-02 10:16:31,719 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:31,918 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101631.jpg
+[2026-06-02 10:16:31] [INFO] Person entered view and image saved.
+2026-06-02 10:16:31,920 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:34,664 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101634.jpg
+[2026-06-02 10:16:34] [INFO] Person entered view and image saved.
+2026-06-02 10:16:34,666 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:35,135 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101635.jpg
+[2026-06-02 10:16:35] [INFO] Person entered view and image saved.
+2026-06-02 10:16:35,137 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:35,337 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101635.jpg
+[2026-06-02 10:16:35] [INFO] Person entered view and image saved.
+2026-06-02 10:16:35,338 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:39,388 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101639.jpg
+[2026-06-02 10:16:39] [INFO] Person entered view and image saved.
+2026-06-02 10:16:39,389 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:39,605 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101639.jpg
+[2026-06-02 10:16:39] [INFO] Person entered view and image saved.
+2026-06-02 10:16:39,606 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:39,813 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101639.jpg
+[2026-06-02 10:16:39] [INFO] Person entered view and image saved.
+2026-06-02 10:16:39,814 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:48,584 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101648.jpg
+[2026-06-02 10:16:48] [INFO] Person entered view and image saved.
+2026-06-02 10:16:48,586 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:48,808 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101648.jpg
+[2026-06-02 10:16:48] [INFO] Person entered view and image saved.
+2026-06-02 10:16:48,810 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:49,027 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101649.jpg
+[2026-06-02 10:16:49] [INFO] Person entered view and image saved.
+2026-06-02 10:16:49,028 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:49,254 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101649.jpg
+[2026-06-02 10:16:49] [INFO] Person entered view and image saved.
+2026-06-02 10:16:49,257 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:49,477 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101649.jpg
+[2026-06-02 10:16:49] [INFO] Person entered view and image saved.
+2026-06-02 10:16:49,478 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:56,674 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101656.jpg
+[2026-06-02 10:16:56] [INFO] Person entered view and image saved.
+2026-06-02 10:16:56,675 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:56,900 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101656.jpg
+[2026-06-02 10:16:56] [INFO] Person entered view and image saved.
+2026-06-02 10:16:56,901 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:57,120 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101657.jpg
+[2026-06-02 10:16:57] [INFO] Person entered view and image saved.
+2026-06-02 10:16:57,121 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:57,348 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101657.jpg
+[2026-06-02 10:16:57] [INFO] Person entered view and image saved.
+2026-06-02 10:16:57,349 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:57,565 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101657.jpg
+[2026-06-02 10:16:57] [INFO] Person entered view and image saved.
+2026-06-02 10:16:57,566 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:57,797 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101657.jpg
+[2026-06-02 10:16:57] [INFO] Person entered view and image saved.
+2026-06-02 10:16:57,799 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:58,034 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101658.jpg
+[2026-06-02 10:16:58] [INFO] Person entered view and image saved.
+2026-06-02 10:16:58,036 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:58,260 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101658.jpg
+[2026-06-02 10:16:58] [INFO] Person entered view and image saved.
+2026-06-02 10:16:58,262 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:58,495 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101658.jpg
+[2026-06-02 10:16:58] [INFO] Person entered view and image saved.
+2026-06-02 10:16:58,496 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:58,711 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101658.jpg
+[2026-06-02 10:16:58] [INFO] Person entered view and image saved.
+2026-06-02 10:16:58,713 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:58,946 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101658.jpg
+[2026-06-02 10:16:58] [INFO] Person entered view and image saved.
+2026-06-02 10:16:58,947 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:59,181 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101659.jpg
+[2026-06-02 10:16:59] [INFO] Person entered view and image saved.
+2026-06-02 10:16:59,182 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:16:59,351 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_101659.jpg
+[2026-06-02 10:16:59] [INFO] Person entered view and image saved.
+2026-06-02 10:16:59,353 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 10:22:05,384 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 10:22:05,385 [INFO] pro-surveillance: Loaded 2 known face templates
+2026-06-02 10:24:15,215 [ERROR] pro-surveillance: YOLO load error: ultralytics YOLO library is required. Install with: pip install ultralytics
+2026-06-02 10:25:28,623 [ERROR] pro-surveillance: YOLO load error: ultralytics YOLO library is required. Install with: pip install ultralytics
+2026-06-02 10:32:27,635 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 10:32:43,635 [ERROR] pro-surveillance: YOLO load error: 'FaceRecognitionEngine' object has no attribute 'known_descriptors'
+2026-06-02 10:35:08,325 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 10:35:08,325 [INFO] pro-surveillance: Loaded 2 known face templates
+[2026-06-02 10:35:12] [INFO] Entered fullscreen mode
+2026-06-02 10:35:12,746 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 10:35:26] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 10:35:26,999 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+[2026-06-02 10:35:27] [INFO] Monitoring started with sources: [0, 'http://192.168.1.5:8080/video']
+2026-06-02 10:35:27,019 [INFO] pro-surveillance: INFO: Monitoring started with sources: [0, 'http://192.168.1.5:8080/video']
+[2026-06-02 10:35:28] [INFO] Connected to 0
+2026-06-02 10:35:28,388 [INFO] pro-surveillance: INFO: Connected to 0
+2026-06-02 10:35:30,395 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_103530.jpg
+[2026-06-02 10:35:30] [INFO] Person entered view and image saved.
+2026-06-02 10:35:30,397 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 11:04:36,518 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 11:04:36,521 [INFO] pro-surveillance: Loaded 2 known face templates
+[2026-06-02 11:04:51] [INFO] Entered fullscreen mode
+2026-06-02 11:04:51,585 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 11:05:07] [INFO] Camera source selected: Laptop Webcam
+2026-06-02 11:05:07,824 [INFO] pro-surveillance: INFO: Camera source selected: Laptop Webcam
+2026-06-02 11:05:08,066 [INFO] pro-surveillance: Started recording: recordings\2026-06-02\recording_110507.mp4
+[2026-06-02 11:05:08] [INFO] Monitoring started with sources: [0, 'http://192.168.1.5:8080/video']
+2026-06-02 11:05:08,069 [INFO] pro-surveillance: INFO: Monitoring started with sources: [0, 'http://192.168.1.5:8080/video']
+[2026-06-02 11:05:09] [INFO] Connected to 0
+2026-06-02 11:05:09,106 [INFO] pro-surveillance: INFO: Connected to 0
+[2026-06-02 11:05:11] [INFO] Known Person (kiruthika) entered
+2026-06-02 11:05:11,043 [INFO] pro-surveillance: INFO: Known Person (kiruthika) entered
+2026-06-02 11:05:11,068 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_110511.jpg
+[2026-06-02 11:05:11] [INFO] Person entered view and image saved.
+2026-06-02 11:05:11,071 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 11:08:47,093 [ERROR] pro-surveillance: YOLO load error: ultralytics YOLO library is required. Install with: pip install ultralytics
+2026-06-02 11:09:05,837 [ERROR] pro-surveillance: YOLO load error: ultralytics YOLO library is required. Install with: pip install ultralytics
+2026-06-02 11:13:15,119 [WARNING] pro-surveillance: YOLO unavailable, falling back to OpenCV HOG detector: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "c:\Users\ELCOT\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\torch\lib\c10.dll" or one of its dependencies.
+2026-06-02 11:13:29,158 [INFO] pro-surveillance: Loaded 1 known face templates
+2026-06-02 11:14:19,152 [WARNING] pro-surveillance: YOLO unavailable, falling back to OpenCV HOG detector: [WinError 1114] A dynamic link library (DLL) initialization routine failed. Error loading "c:\Users\ELCOT\AppData\Local\Python\pythoncore-3.12-64\Lib\site-packages\torch\lib\c10.dll" or one of its dependencies.
+2026-06-02 11:14:24,107 [INFO] pro-surveillance: Loaded 1 known face templates
+2026-06-02 11:16:01,595 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 11:16:01,596 [INFO] pro-surveillance: Loaded 1 known face templates
+[2026-06-02 11:16:06] [INFO] Entered fullscreen mode
+2026-06-02 11:16:06,435 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 11:17:46] [INFO] Reset zoom to fit-to-window
+2026-06-02 11:17:46,139 [INFO] pro-surveillance: INFO: Reset zoom to fit-to-window
+[2026-06-02 11:17:53] [INFO] Camera source selected: Mobile IP Webcam
+2026-06-02 11:17:53,750 [INFO] pro-surveillance: INFO: Camera source selected: Mobile IP Webcam
+2026-06-02 11:17:53,970 [INFO] pro-surveillance: Started recording: recordings\2026-06-02\recording_111753.mp4
+[2026-06-02 11:17:53] [INFO] Monitoring started with sources: ['http://192.168.1.68:8080', 0]
+2026-06-02 11:17:53,980 [INFO] pro-surveillance: INFO: Monitoring started with sources: ['http://192.168.1.68:8080', 0]
+[2026-06-02 11:17:55] [INFO] Retrying next camera source...
+2026-06-02 11:17:55,927 [INFO] pro-surveillance: INFO: Retrying next camera source...
+[2026-06-02 11:17:58] [INFO] Connected to 0
+2026-06-02 11:17:58,106 [INFO] pro-surveillance: INFO: Connected to 0
+[2026-06-02 11:17:59] [INFO] Known Person (kiruthika) entered
+2026-06-02 11:17:59,759 [INFO] pro-surveillance: INFO: Known Person (kiruthika) entered
+2026-06-02 11:17:59,771 [INFO] pro-surveillance: Saved capture: captures\person_entry_20260602_111759.jpg
+[2026-06-02 11:17:59] [INFO] Person entered view and image saved.
+2026-06-02 11:17:59,774 [INFO] pro-surveillance: INFO: Person entered view and image saved.
+2026-06-02 11:20:13,778 [INFO] pro-surveillance: YOLOv8 person detector loaded
+2026-06-02 11:20:13,778 [INFO] pro-surveillance: Loaded 1 known face templates
+[2026-06-02 11:20:42] [INFO] Entered fullscreen mode
+2026-06-02 11:20:42,825 [INFO] pro-surveillance: INFO: Entered fullscreen mode
+[2026-06-02 11:20:44] [INFO] Reset zoom to fit-to-window
+2026-06-02 11:20:44,631 [INFO] pro-surveillance: INFO: Reset zoom to fit-to-window
+[2026-06-02 11:29:26] [INFO] Exited fullscreen mode
+2026-06-02 11:29:26,831 [INFO] pro-surveillance: INFO: Exited fullscreen mode
